@@ -1,0 +1,6 @@
+{
+  "name": "Multi-Tenant Inventory & POS Ledger",
+  "description": "A secure, high-performance Multi-Tenant Inventory and Point of Sale (POS) system with multi-manager isolation, automated debt ledgers, dynamic checkout, and multi-interval profit analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

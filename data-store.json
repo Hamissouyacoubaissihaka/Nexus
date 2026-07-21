@@ -1,0 +1,590 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "username": "admin",
+      "name": "Dave (Administrator)",
+      "role": "ADMIN"
+    },
+    {
+      "id": "manager-1",
+      "username": "alice",
+      "name": "Alice (Electronics Manager)",
+      "role": "MANAGER"
+    },
+    {
+      "id": "manager-2",
+      "username": "bob",
+      "name": "Bob (Groceries Manager)",
+      "role": "MANAGER"
+    }
+  ],
+  "stores": [
+    {
+      "id": "store-1",
+      "name": "Dépôt Katako (Niamey)",
+      "managerId": "manager-1",
+      "address": "Marché de Katako, Niamey",
+      "phone": "+227 90 22 33 44"
+    },
+    {
+      "id": "store-2",
+      "name": "Boutique Grand Marché",
+      "managerId": "manager-2",
+      "address": "Grand Marché, Niamey",
+      "phone": "+227 91 55 66 77"
+    },
+    {
+      "id": "store-3",
+      "name": "Succursale Sabon Gari (Maradi)",
+      "managerId": "admin-1",
+      "address": "Sarkin Yara, Maradi",
+      "phone": "+227 99 88 77 66"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "sku": "MNT-4K-27",
+      "name": "Ultra HD Monitor 27\"",
+      "description": "4K IPS Professional Monitor",
+      "costPrice": 250,
+      "sellingPrice": 399,
+      "stockQuantity": 15,
+      "guardName": "Alice",
+      "managerId": "manager-1"
+    },
+    {
+      "id": "prod-2",
+      "sku": "KBD-RGB-MX",
+      "name": "Mechanical Keyboard",
+      "description": "RGB Backlit Mechanical Keyboard Cherry MX Brown",
+      "costPrice": 70,
+      "sellingPrice": 129,
+      "stockQuantity": 30,
+      "guardName": "Alice",
+      "managerId": "manager-1"
+    },
+    {
+      "id": "prod-3",
+      "sku": "MSE-WRL-ER",
+      "name": "Wireless Ergonomic Mouse",
+      "description": "Precision wireless mouse with thumb rest",
+      "costPrice": 40,
+      "sellingPrice": 79,
+      "stockQuantity": 45,
+      "guardName": "Alice",
+      "managerId": "manager-1"
+    },
+    {
+      "id": "prod-4",
+      "sku": "AUD-ANC-99",
+      "name": "Noise Cancelling Headphones",
+      "description": "Active noise cancelling over-ear headphones",
+      "costPrice": 110,
+      "sellingPrice": 199,
+      "stockQuantity": 20,
+      "guardName": "Alice",
+      "managerId": "manager-1"
+    },
+    {
+      "id": "prod-5",
+      "sku": "ORG-HNY-05",
+      "name": "Organic Honey Jar (500g)",
+      "description": "Raw unpasteurized wildflower honey",
+      "costPrice": 8,
+      "sellingPrice": 15,
+      "stockQuantity": 50,
+      "guardName": "Bob",
+      "managerId": "manager-2"
+    },
+    {
+      "id": "prod-6",
+      "sku": "CFE-ESP-01",
+      "name": "Premium Espresso Beans (1kg)",
+      "description": "Dark roast single-origin Arabica beans",
+      "costPrice": 15,
+      "sellingPrice": 28,
+      "stockQuantity": 35,
+      "guardName": "Bob",
+      "managerId": "manager-2"
+    },
+    {
+      "id": "prod-7",
+      "sku": "OIL-EVO-01",
+      "name": "Olive Oil (1L)",
+      "description": "Cold-pressed extra virgin olive oil",
+      "costPrice": 12,
+      "sellingPrice": 22,
+      "stockQuantity": 40,
+      "guardName": "Bob",
+      "managerId": "manager-2",
+      "barcode": "",
+      "category": "A"
+    },
+    {
+      "id": "prod-8",
+      "sku": "BRD-SRD-01",
+      "name": "Artisanal Sourdough Bread",
+      "description": "Freshly baked naturally leavened bread",
+      "costPrice": 3,
+      "sellingPrice": 8,
+      "stockQuantity": 25,
+      "guardName": "Bob",
+      "managerId": "manager-2"
+    }
+  ],
+  "inventories": [
+    {
+      "id": "inv-1-1",
+      "productId": "prod-1",
+      "storeId": "store-1",
+      "stockQuantity": 40
+    },
+    {
+      "id": "inv-1-2",
+      "productId": "prod-2",
+      "storeId": "store-1",
+      "stockQuantity": 60
+    },
+    {
+      "id": "inv-1-3",
+      "productId": "prod-3",
+      "storeId": "store-1",
+      "stockQuantity": 30
+    },
+    {
+      "id": "inv-1-4",
+      "productId": "prod-4",
+      "storeId": "store-1",
+      "stockQuantity": 15
+    },
+    {
+      "id": "inv-1-5",
+      "productId": "prod-5",
+      "storeId": "store-1",
+      "stockQuantity": 120
+    },
+    {
+      "id": "inv-1-6",
+      "productId": "prod-6",
+      "storeId": "store-1",
+      "stockQuantity": 10
+    },
+    {
+      "id": "inv-2-1",
+      "productId": "prod-1",
+      "storeId": "store-2",
+      "stockQuantity": 20
+    },
+    {
+      "id": "inv-2-2",
+      "productId": "prod-2",
+      "storeId": "store-2",
+      "stockQuantity": 35
+    },
+    {
+      "id": "inv-2-3",
+      "productId": "prod-3",
+      "storeId": "store-2",
+      "stockQuantity": 45
+    },
+    {
+      "id": "inv-2-4",
+      "productId": "prod-4",
+      "storeId": "store-2",
+      "stockQuantity": 25
+    },
+    {
+      "id": "inv-2-5",
+      "productId": "prod-5",
+      "storeId": "store-2",
+      "stockQuantity": 90
+    },
+    {
+      "id": "inv-2-6",
+      "productId": "prod-6",
+      "storeId": "store-2",
+      "stockQuantity": 15
+    },
+    {
+      "id": "inv-3-1",
+      "productId": "prod-1",
+      "storeId": "store-3",
+      "stockQuantity": 15
+    },
+    {
+      "id": "inv-3-2",
+      "productId": "prod-2",
+      "storeId": "store-3",
+      "stockQuantity": 20
+    },
+    {
+      "id": "inv-3-3",
+      "productId": "prod-3",
+      "storeId": "store-3",
+      "stockQuantity": 10
+    },
+    {
+      "id": "inv-3-4",
+      "productId": "prod-4",
+      "storeId": "store-3",
+      "stockQuantity": 8
+    },
+    {
+      "id": "inv-3-5",
+      "productId": "prod-5",
+      "storeId": "store-3",
+      "stockQuantity": 40
+    },
+    {
+      "id": "inv-3-6",
+      "productId": "prod-6",
+      "storeId": "store-3",
+      "stockQuantity": 5
+    },
+    {
+      "id": "inv-store-1-prod-7",
+      "productId": "prod-7",
+      "storeId": "store-1",
+      "stockQuantity": 10
+    },
+    {
+      "id": "inv-store-2-prod-7",
+      "productId": "prod-7",
+      "storeId": "store-2",
+      "stockQuantity": 0
+    },
+    {
+      "id": "inv-store-3-prod-7",
+      "productId": "prod-7",
+      "storeId": "store-3",
+      "stockQuantity": 0
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust-1",
+      "name": "John Doe",
+      "phone": "+1 (555) 123-4567",
+      "outstandingDebt": 150
+    },
+    {
+      "id": "cust-2",
+      "name": "Jane Smith",
+      "phone": "+1 (555) 987-6543",
+      "outstandingDebt": 45
+    },
+    {
+      "id": "cust-3",
+      "name": "Robert Johnson",
+      "phone": "+1 (555) 456-7890",
+      "outstandingDebt": 20
+    }
+  ],
+  "debtLogs": [
+    {
+      "id": "log-init-1",
+      "customerId": "cust-1",
+      "customerName": "John Doe",
+      "timestamp": "2026-07-10T22:42:07.000Z",
+      "type": "INITIAL",
+      "amountChanged": 150,
+      "previousBalance": 0,
+      "newBalance": 150,
+      "notes": "Pre-existing account ledger setup"
+    },
+    {
+      "id": "log-init-2",
+      "customerId": "cust-2",
+      "customerName": "Jane Smith",
+      "timestamp": "2026-07-15T22:42:07.000Z",
+      "type": "INITIAL",
+      "amountChanged": 45,
+      "previousBalance": 0,
+      "newBalance": 45,
+      "notes": "Pre-existing account ledger setup"
+    },
+    {
+      "id": "log-tx-2",
+      "customerId": "cust-3",
+      "customerName": "Robert Johnson",
+      "timestamp": "2026-07-20T22:12:07.000Z",
+      "type": "DEBT_INCREASE",
+      "amountChanged": 20,
+      "previousBalance": 0,
+      "newBalance": 20,
+      "referenceId": "TX-20260720-002",
+      "notes": "Debt incurred during checkout (POS Checkout)"
+    },
+    {
+      "id": "log-tx-3",
+      "customerId": "cust-2",
+      "customerName": "Jane Smith",
+      "timestamp": "2026-07-18T22:42:07.000Z",
+      "type": "DEBT_INCREASE",
+      "amountChanged": 40,
+      "previousBalance": 5,
+      "newBalance": 45,
+      "referenceId": "TX-20261807-001",
+      "notes": "Debt incurred during checkout (POS Checkout)"
+    }
+  ],
+  "sales": [
+    {
+      "id": "tx-1",
+      "reference": "TX-20260720-001",
+      "timestamp": "2026-07-20T20:42:07.000Z",
+      "managerId": "manager-1",
+      "managerName": "Alice (Electronics Manager)",
+      "customerName": "John Doe",
+      "customerId": "cust-1",
+      "items": [
+        {
+          "productId": "prod-2",
+          "name": "Mechanical Keyboard",
+          "quantity": 1,
+          "costPrice": 70,
+          "sellingPrice": 129
+        }
+      ],
+      "subtotal": 129,
+      "tax": 10.32,
+      "total": 139.32,
+      "paidAmount": 139.32,
+      "debtAmount": 0,
+      "netProfit": 59
+    },
+    {
+      "id": "tx-2",
+      "reference": "TX-20260720-002",
+      "timestamp": "2026-07-20T22:12:07.000Z",
+      "managerId": "manager-2",
+      "managerName": "Bob (Groceries Manager)",
+      "customerName": "Robert Johnson",
+      "customerId": "cust-3",
+      "items": [
+        {
+          "productId": "prod-5",
+          "name": "Organic Honey Jar (500g)",
+          "quantity": 2,
+          "costPrice": 8,
+          "sellingPrice": 15
+        },
+        {
+          "productId": "prod-8",
+          "name": "Artisanal Sourdough Bread",
+          "quantity": 1,
+          "costPrice": 3,
+          "sellingPrice": 8
+        }
+      ],
+      "subtotal": 38,
+      "tax": 3.04,
+      "total": 41.04,
+      "paidAmount": 21.04,
+      "debtAmount": 20,
+      "netProfit": 19
+    },
+    {
+      "id": "tx-3",
+      "reference": "TX-20260718-001",
+      "timestamp": "2026-07-18T22:42:07.000Z",
+      "managerId": "manager-1",
+      "managerName": "Alice (Electronics Manager)",
+      "customerName": "Jane Smith",
+      "customerId": "cust-2",
+      "items": [
+        {
+          "productId": "prod-3",
+          "name": "Wireless Ergonomic Mouse",
+          "quantity": 1,
+          "costPrice": 40,
+          "sellingPrice": 79
+        }
+      ],
+      "subtotal": 79,
+      "tax": 6.32,
+      "total": 85.32,
+      "paidAmount": 45.32,
+      "debtAmount": 40,
+      "netProfit": 39
+    },
+    {
+      "id": "tx-4",
+      "reference": "TX-20260715-001",
+      "timestamp": "2026-07-15T22:42:07.000Z",
+      "managerId": "manager-2",
+      "managerName": "Bob (Groceries Manager)",
+      "customerName": "Walk-in Customer",
+      "items": [
+        {
+          "productId": "prod-6",
+          "name": "Premium Espresso Beans (1kg)",
+          "quantity": 3,
+          "costPrice": 15,
+          "sellingPrice": 28
+        }
+      ],
+      "subtotal": 84,
+      "tax": 6.72,
+      "total": 90.72,
+      "paidAmount": 90.72,
+      "debtAmount": 0,
+      "netProfit": 39
+    },
+    {
+      "id": "tx-5",
+      "reference": "TX-20260710-001",
+      "timestamp": "2026-07-10T22:42:07.000Z",
+      "managerId": "manager-1",
+      "managerName": "Alice (Electronics Manager)",
+      "customerName": "Walk-in Customer",
+      "items": [
+        {
+          "productId": "prod-4",
+          "name": "Noise Cancelling Headphones",
+          "quantity": 1,
+          "costPrice": 110,
+          "sellingPrice": 199
+        }
+      ],
+      "subtotal": 199,
+      "tax": 15.92,
+      "total": 214.92,
+      "paidAmount": 214.92,
+      "debtAmount": 0,
+      "netProfit": 89
+    },
+    {
+      "id": "tx-6",
+      "reference": "TX-20260628-001",
+      "timestamp": "2026-06-28T22:42:07.000Z",
+      "managerId": "manager-2",
+      "managerName": "Bob (Groceries Manager)",
+      "customerName": "Jane Smith",
+      "customerId": "cust-2",
+      "items": [
+        {
+          "productId": "prod-7",
+          "name": "Extra Virgin Olive Oil (1L)",
+          "quantity": 2,
+          "costPrice": 12,
+          "sellingPrice": 22
+        }
+      ],
+      "subtotal": 44,
+      "tax": 3.52,
+      "total": 47.52,
+      "paidAmount": 47.52,
+      "debtAmount": 0,
+      "netProfit": 20
+    },
+    {
+      "id": "tx-7",
+      "reference": "TX-20260415-001",
+      "timestamp": "2026-04-15T22:42:07.000Z",
+      "managerId": "manager-1",
+      "managerName": "Alice (Electronics Manager)",
+      "customerName": "John Doe",
+      "customerId": "cust-1",
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Ultra HD Monitor 27\"",
+          "quantity": 2,
+          "costPrice": 250,
+          "sellingPrice": 399
+        }
+      ],
+      "subtotal": 798,
+      "tax": 63.84,
+      "total": 861.84,
+      "paidAmount": 861.84,
+      "debtAmount": 0,
+      "netProfit": 298
+    },
+    {
+      "id": "tx-8",
+      "reference": "TX-20260210-001",
+      "timestamp": "2026-02-10T22:42:07.000Z",
+      "managerId": "manager-2",
+      "managerName": "Bob (Groceries Manager)",
+      "customerName": "Walk-in Customer",
+      "items": [
+        {
+          "productId": "prod-6",
+          "name": "Premium Espresso Beans (1kg)",
+          "quantity": 5,
+          "costPrice": 15,
+          "sellingPrice": 28
+        },
+        {
+          "productId": "prod-7",
+          "name": "Extra Virgin Olive Oil (1L)",
+          "quantity": 4,
+          "costPrice": 12,
+          "sellingPrice": 22
+        }
+      ],
+      "subtotal": 228,
+      "tax": 18.24,
+      "total": 246.24,
+      "paidAmount": 246.24,
+      "debtAmount": 0,
+      "netProfit": 105
+    },
+    {
+      "id": "sale-30sarrwa1",
+      "reference": "FA-260721-RWA1",
+      "timestamp": "2026-07-21T05:39:04.943Z",
+      "storeId": "store-1",
+      "storeName": "Dépôt Katako (Niamey)",
+      "cashierId": "admin-1",
+      "cashierName": "Dave (Administrator)",
+      "customerName": "Client Passager",
+      "subtotal": 1995,
+      "tax": 0,
+      "total": 1995,
+      "paidAmount": 1000,
+      "debtAmount": 995,
+      "netProfit": 745,
+      "items": [
+        {
+          "id": "sitem-tsstxucd9",
+          "saleId": "sale-30sarrwa1",
+          "productId": "prod-1",
+          "name": "Ultra HD Monitor 27\"",
+          "quantity": 5,
+          "costPrice": 250,
+          "sellingPrice": 399
+        }
+      ]
+    }
+  ],
+  "saleItems": [
+    {
+      "id": "sitem-tsstxucd9",
+      "saleId": "sale-30sarrwa1",
+      "productId": "prod-1",
+      "name": "Ultra HD Monitor 27\"",
+      "quantity": 5,
+      "costPrice": 250,
+      "sellingPrice": 399
+    }
+  ],
+  "payments": [],
+  "settings": {
+    "companyName": "Alh Naira & Fils",
+    "companyLogo": "",
+    "currency": "FCFA",
+    "businessAddress": "Avenue du Général de Gaulle, Niamey, Niger",
+    "phone": "+227 20 73 11 22",
+    "receiptHeader": "ALH NAIRA BUSINESS ERP\nBIENVENUE AU NIGER",
+    "receiptFooter": "Merci pour votre confiance!\nChaque franc compte.",
+    "defaultLanguage": "FR",
+    "theme": "charcoal",
+    "taxRate": 0,
+    "loginBgStyle": "gold-black"
+  }
+}

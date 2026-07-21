@@ -1,0 +1,516 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-emerald-400: var(--theme-emerald-400, #fbbf24);
+  --color-emerald-500: var(--theme-emerald-500, #f59e0b);
+  --color-emerald-600: var(--theme-emerald-600, #d97706);
+  --color-emerald-700: var(--theme-emerald-700, #b45309);
+  --color-emerald-800: var(--theme-emerald-800, #92400e);
+  --color-emerald-900: var(--theme-emerald-900, #78350f);
+
+  --color-zinc-950: var(--app-zinc-950, #000000);
+  --color-zinc-900: var(--app-zinc-900, #08080a);
+  --color-zinc-800: var(--app-zinc-800, #1c1917);
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+/* ==========================================================================
+   OBSIDIAN GOLD DARK THEME (ACTIVE BY DEFAULT / WHEN html:not(.theme-light))
+   ========================================================================== */
+html:not(.theme-light) {
+  background-color: #050508 !important;
+  color: #f4f4f5 !important;
+}
+
+html:not(.theme-light) body, 
+html:not(.theme-light) #root {
+  background-color: #050508 !important;
+  color: #f4f4f5 !important;
+}
+
+/* Elegant layered background hierarchy */
+html:not(.theme-light) .bg-white,
+html:not(.theme-light) .bg-zinc-50,
+html:not(.theme-light) .bg-zinc-100,
+html:not(.theme-light) .bg-zinc-200,
+html:not(.theme-light) .bg-slate-50,
+html:not(.theme-light) .bg-slate-100,
+html:not(.theme-light) .bg-emerald-50,
+html:not(.theme-light) .bg-emerald-100,
+html:not(.theme-light) .bg-emerald-50\/30,
+html:not(.theme-light) .bg-indigo-50\/30,
+html:not(.theme-light) .bg-amber-50\/20,
+html:not(.theme-light) .bg-rose-50\/20 {
+  background-color: #101015 !important; /* Beautiful dark charcoal container background */
+}
+
+html:not(.theme-light) .bg-zinc-800,
+html:not(.theme-light) .bg-zinc-900,
+html:not(.theme-light) .bg-zinc-950,
+html:not(.theme-light) .bg-slate-800,
+html:not(.theme-light) .bg-slate-900,
+html:not(.theme-light) .bg-slate-950 {
+  background-color: #0b0b0e !important; /* Slightly darker charcoal for deep panels */
+}
+
+/* Style cards, lists, sidebars, headers with high-contrast luxury dark backgrounds & gold borders */
+html:not(.theme-light) .border,
+html:not(.theme-light) .border-zinc-100,
+html:not(.theme-light) .border-zinc-200,
+html:not(.theme-light) .border-zinc-300,
+html:not(.theme-light) .border-zinc-700,
+html:not(.theme-light) .border-zinc-800,
+html:not(.theme-light) .border-zinc-900,
+html:not(.theme-light) .border-slate-100,
+html:not(.theme-light) .border-slate-200,
+html:not(.theme-light) .border-slate-800,
+html:not(.theme-light) .border-emerald-100,
+html:not(.theme-light) .border-indigo-100,
+html:not(.theme-light) .border-amber-100,
+html:not(.theme-light) .border-rose-100 {
+  border-color: rgba(245, 158, 11, 0.2) !important; /* Elegant thin gold/amber border */
+}
+
+/* Cards, modals, tables, dialogs styling with subtle gold border glow */
+html:not(.theme-light) div.bg-white,
+html:not(.theme-light) div.bg-zinc-900,
+html:not(.theme-light) div.bg-zinc-950,
+html:not(.theme-light) div.bg-slate-900,
+html:not(.theme-light) .shadow-xl,
+html:not(.theme-light) .shadow-md,
+html:not(.theme-light) .rounded-2xl,
+html:not(.theme-light) .rounded-xl {
+  background-color: #101015 !important; /* Extremely rich obsidian black */
+  border: 1px solid rgba(245, 158, 11, 0.2) !important;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7), 0 1px 3px rgba(245, 158, 11, 0.05) !important;
+}
+
+/* Text Element Styling - Perfect contrast pairing of clean white and warm cream */
+html:not(.theme-light) h1, 
+html:not(.theme-light) h2, 
+html:not(.theme-light) h3, 
+html:not(.theme-light) h4, 
+html:not(.theme-light) h5, 
+html:not(.theme-light) h6, 
+html:not(.theme-light) strong, 
+html:not(.theme-light) b, 
+html:not(.theme-light) .font-extrabold {
+  color: #ffffff !important; /* Clean premium white for headings & highlights */
+}
+
+html:not(.theme-light) p, 
+html:not(.theme-light) span, 
+html:not(.theme-light) label, 
+html:not(.theme-light) em, 
+html:not(.theme-light) li, 
+html:not(.theme-light) select, 
+html:not(.theme-light) option, 
+html:not(.theme-light) input, 
+html:not(.theme-light) textarea {
+  color: #e4e4e7 !important; /* Soft warm cream text for superb readability over dark backgrounds */
+}
+
+/* Important numeric figures, price totals, badges, stock counts */
+html:not(.theme-light) .text-emerald-600,
+html:not(.theme-light) .text-emerald-500,
+html:not(.theme-light) .text-emerald-400,
+html:not(.theme-light) .text-amber-500,
+html:not(.theme-light) .text-amber-600,
+html:not(.theme-light) .text-yellow-500,
+html:not(.theme-light) .font-mono,
+html:not(.theme-light) .text-3xl,
+html:not(.theme-light) .text-2xl {
+  color: #ffffff !important; /* Make critical stats and financial numbers pop in clean white */
+}
+
+/* Secondary muted elements */
+html:not(.theme-light) .text-zinc-400,
+html:not(.theme-light) .text-zinc-500,
+html:not(.theme-light) .text-slate-400,
+html:not(.theme-light) .text-slate-500,
+html:not(.theme-light) .text-indigo-600,
+html:not(.theme-light) .text-indigo-400,
+html:not(.theme-light) .text-teal-600,
+html:not(.theme-light) .text-teal-400 {
+  color: #a1a1aa !important; /* Clean soft zinc gray for secondary/helper text */
+}
+
+/* Very small/dimmed descriptors */
+html:not(.theme-light) .text-[10px],
+html:not(.theme-light) .text-[11px],
+html:not(.theme-light) .text-xs.text-zinc-400,
+html:not(.theme-light) .text-xs.text-zinc-500,
+html:not(.theme-light) .text-zinc-600 {
+  color: #71717a !important; /* Muted descriptor gray */
+}
+
+/* SVG icon colors - convert to clean white stroke/fill */
+html:not(.theme-light) svg {
+  stroke: #ffffff !important;
+}
+
+html:not(.theme-light) svg.text-amber-500,
+html:not(.theme-light) svg.text-emerald-600,
+html:not(.theme-light) svg.text-emerald-500,
+html:not(.theme-light) svg.text-blue-500,
+html:not(.theme-light) svg.text-zinc-400 {
+  stroke: #ffffff !important;
+  fill: transparent !important;
+}
+
+/* Exceptions: text and icons inside buttons or active controls */
+html:not(.theme-light) button.bg-emerald-600,
+html:not(.theme-light) button.bg-amber-600,
+html:not(.theme-light) button.bg-teal-600,
+html:not(.theme-light) button.bg-indigo-600,
+html:not(.theme-light) button.bg-rose-600,
+html:not(.theme-light) button.bg-purple-600,
+html:not(.theme-light) button.bg-slate-800,
+html:not(.theme-light) button.bg-zinc-900,
+html:not(.theme-light) button.bg-black,
+html:not(.theme-light) .bg-amber-500,
+html:not(.theme-light) .bg-emerald-500,
+html:not(.theme-light) .bg-emerald-600 {
+  background-color: #f59e0b !important; /* Rich gold button back */
+  color: #000000 !important; /* Perfect high-contrast black text */
+  border-color: #f59e0b !important;
+  font-weight: 700 !important;
+}
+
+html:not(.theme-light) button.bg-emerald-600 *,
+html:not(.theme-light) button.bg-amber-600 *,
+html:not(.theme-light) button.bg-teal-600 *,
+html:not(.theme-light) button.bg-indigo-600 *,
+html:not(.theme-light) button.bg-rose-600 *,
+html:not(.theme-light) button.bg-purple-600 *,
+html:not(.theme-light) button.bg-slate-800 *,
+html:not(.theme-light) button.bg-zinc-900 *,
+html:not(.theme-light) button.bg-black *,
+html:not(.theme-light) .bg-amber-500 *,
+html:not(.theme-light) .bg-emerald-500 *,
+html:not(.theme-light) .bg-emerald-600 * {
+  color: #000000 !important;
+  stroke: #000000 !important;
+}
+
+html:not(.theme-light) button.bg-emerald-600:hover,
+html:not(.theme-light) button.bg-amber-600:hover,
+html:not(.theme-light) button.bg-teal-600:hover,
+html:not(.theme-light) button.bg-indigo-600:hover,
+html:not(.theme-light) button.bg-rose-600:hover,
+html:not(.theme-light) button.bg-purple-600:hover,
+html:not(.theme-light) button.bg-slate-800:hover,
+html:not(.theme-light) button.bg-zinc-900:hover,
+html:not(.theme-light) button.bg-black:hover,
+html:not(.theme-light) .bg-amber-500:hover,
+html:not(.theme-light) .bg-emerald-500:hover {
+  background-color: #fbbf24 !important; /* Luxurious bright gold hover */
+  color: #000000 !important;
+}
+
+/* Form Inputs, select options & textareas styling */
+html:not(.theme-light) input[type="text"],
+html:not(.theme-light) input[type="number"],
+html:not(.theme-light) input[type="password"],
+html:not(.theme-light) input[type="email"],
+html:not(.theme-light) input[type="date"],
+html:not(.theme-light) select,
+html:not(.theme-light) textarea {
+  background-color: #07070a !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(245, 158, 11, 0.3) !important;
+}
+
+html:not(.theme-light) input:focus,
+html:not(.theme-light) select:focus,
+html:not(.theme-light) textarea:focus {
+  outline: none !important;
+  border-color: #fbbf24 !important;
+  box-shadow: 0 0 10px rgba(251, 191, 36, 0.2) !important;
+}
+
+/* Table elements */
+html:not(.theme-light) table, 
+html:not(.theme-light) thead, 
+html:not(.theme-light) tbody, 
+html:not(.theme-light) tr, 
+html:not(.theme-light) th, 
+html:not(.theme-light) td {
+  background-color: #101015 !important;
+  border-color: rgba(245, 158, 11, 0.1) !important;
+}
+
+html:not(.theme-light) th, 
+html:not(.theme-light) td {
+  background-color: #101015 !important;
+}
+
+html:not(.theme-light) th span, 
+html:not(.theme-light) th p, 
+html:not(.theme-light) th {
+  color: #ffffff !important;
+  font-weight: 800 !important;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+html:not(.theme-light) td span, 
+html:not(.theme-light) td p, 
+html:not(.theme-light) td {
+  color: #e4e4e7 !important;
+}
+
+/* Tabs & active navigation states */
+html:not(.theme-light) .border-emerald-500,
+html:not(.theme-light) .border-emerald-600,
+html:not(.theme-light) .border-amber-500 {
+  border-color: #fbbf24 !important;
+}
+
+/* Alerts & Badges - Golden Glow */
+html:not(.theme-light) .bg-rose-50,
+html:not(.theme-light) .bg-rose-500\/10,
+html:not(.theme-light) .bg-amber-500\/10,
+html:not(.theme-light) .bg-teal-500\/10,
+html:not(.theme-light) .bg-zinc-100,
+html:not(.theme-light) .bg-zinc-800,
+html:not(.theme-light) .bg-zinc-900\/40 {
+  background-color: rgba(245, 158, 11, 0.06) !important;
+  border-color: rgba(245, 158, 11, 0.2) !important;
+}
+
+html:not(.theme-light) .text-rose-600,
+html:not(.theme-light) .text-rose-400,
+html:not(.theme-light) .text-amber-700,
+html:not(.theme-light) .text-amber-400 {
+  color: #ffffff !important;
+}
+
+/* Custom scrollbar configurations for a luxurious dark gold look */
+html:not(.theme-light) ::-webkit-scrollbar-track {
+  background: #050508;
+}
+
+html:not(.theme-light) ::-webkit-scrollbar-thumb {
+  background: #d97706;
+  border-radius: 4px;
+}
+
+html:not(.theme-light) ::-webkit-scrollbar-thumb:hover {
+  background: #fbbf24;
+}
+
+/* ==========================================================================
+   HIGH-CONTRAST LIGHT THEME (html.theme-light)
+   ========================================================================== */
+html.theme-light {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+html.theme-light body, 
+html.theme-light #root {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+/* Clean crisp containers in light mode */
+html.theme-light .bg-white,
+html.theme-light div.bg-white,
+html.theme-light header,
+html.theme-light nav {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+}
+
+html.theme-light .bg-zinc-50,
+html.theme-light .bg-zinc-100,
+html.theme-light .bg-slate-50,
+html.theme-light .bg-slate-100 {
+  background-color: #f1f5f9 !important;
+}
+
+html.theme-light .bg-zinc-800,
+html.theme-light .bg-zinc-900,
+html.theme-light .bg-zinc-950,
+html.theme-light .bg-slate-800,
+html.theme-light .bg-slate-900,
+html.theme-light .bg-slate-950 {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+/* Card container styling for high-contrast light mode */
+html.theme-light div.bg-white,
+html.theme-light div.bg-zinc-900,
+html.theme-light div.bg-zinc-950,
+html.theme-light .shadow-xl,
+html.theme-light .shadow-md,
+html.theme-light .rounded-2xl,
+html.theme-light .rounded-xl {
+  background-color: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08) !important;
+}
+
+/* High contrast typography in light theme */
+html.theme-light h1, 
+html.theme-light h2, 
+html.theme-light h3, 
+html.theme-light h4, 
+html.theme-light h5, 
+html.theme-light h6, 
+html.theme-light strong, 
+html.theme-light b, 
+html.theme-light .font-extrabold {
+  color: #020617 !important;
+}
+
+html.theme-light p, 
+html.theme-light span, 
+html.theme-light label, 
+html.theme-light em, 
+html.theme-light li, 
+html.theme-light select, 
+html.theme-light option, 
+html.theme-light input, 
+html.theme-light textarea {
+  color: #0f172a !important;
+}
+
+html.theme-light .text-zinc-400,
+html.theme-light .text-zinc-500,
+html.theme-light .text-slate-400,
+html.theme-light .text-slate-500 {
+  color: #475569 !important;
+}
+
+html.theme-light .text-[10px],
+html.theme-light .text-[11px],
+html.theme-light .text-xs.text-zinc-400,
+html.theme-light .text-xs.text-zinc-500 {
+  color: #64748b !important;
+}
+
+/* Financial figures and accents */
+html.theme-light .text-emerald-600,
+html.theme-light .text-emerald-500 {
+  color: #047857 !important;
+  font-weight: 800 !important;
+}
+
+html.theme-light .text-amber-500,
+html.theme-light .text-amber-600 {
+  color: #b45309 !important;
+  font-weight: 800 !important;
+}
+
+/* SVG icons stroke in light theme */
+html.theme-light svg {
+  stroke: #0f172a !important;
+}
+
+html.theme-light svg.text-emerald-600,
+html.theme-light svg.text-emerald-500 {
+  stroke: #047857 !important;
+}
+
+html.theme-light svg.text-rose-500,
+html.theme-light svg.text-rose-600 {
+  stroke: #e11d48 !important;
+}
+
+/* Buttons in light theme */
+html.theme-light button.bg-emerald-600,
+html.theme-light button.bg-amber-600,
+html.theme-light button.bg-teal-600,
+html.theme-light .bg-emerald-500,
+html.theme-light .bg-emerald-600 {
+  background-color: #059669 !important;
+  color: #ffffff !important;
+  border-color: #047857 !important;
+  font-weight: 700 !important;
+}
+
+html.theme-light button.bg-emerald-600 *,
+html.theme-light button.bg-amber-600 *,
+html.theme-light .bg-emerald-600 * {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+html.theme-light button.bg-emerald-600:hover,
+html.theme-light button.bg-amber-600:hover,
+html.theme-light .bg-emerald-600:hover {
+  background-color: #047857 !important;
+  color: #ffffff !important;
+}
+
+/* Form controls in light theme */
+html.theme-light input[type="text"],
+html.theme-light input[type="number"],
+html.theme-light input[type="password"],
+html.theme-light input[type="email"],
+html.theme-light input[type="date"],
+html.theme-light select,
+html.theme-light textarea {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border: 1.5px solid #94a3b8 !important;
+}
+
+html.theme-light input:focus,
+html.theme-light select:focus,
+html.theme-light textarea:focus {
+  outline: none !important;
+  border-color: #0284c7 !important;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15) !important;
+}
+
+/* Tables in light theme */
+html.theme-light table, 
+html.theme-light thead, 
+html.theme-light tbody, 
+html.theme-light tr, 
+html.theme-light th, 
+html.theme-light td {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+html.theme-light th span, 
+html.theme-light th p, 
+html.theme-light th {
+  color: #0f172a !important;
+  font-weight: 800 !important;
+  text-transform: uppercase;
+}
+
+html.theme-light td span, 
+html.theme-light td p, 
+html.theme-light td {
+  color: #1e293b !important;
+}
+
+/* Scrollbars in light theme */
+html.theme-light ::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+html.theme-light ::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 4px;
+}
+
+html.theme-light ::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
